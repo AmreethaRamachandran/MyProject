@@ -1,0 +1,4 @@
+1. open the cmd
+2. cd "C:\Users\Dell\Downloads\College Main Project\PLANT LEAF\SOURCE CODE\plant\app"
+3. python app.py
+4. copy url from prompt and paste to browser.

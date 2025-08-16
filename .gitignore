@@ -1,0 +1,33 @@
+# Python virtual environment
+SOURCE CODE/plant/app/myenv_py39/
+
+# Byte-compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Ignore Python virtual environments
+SOURCE CODE/plant/app/myenv_py39/
+SOURCE CODE/plant/app/myenv/
+SOURCE CODE/plant/app/myenv_new/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore OS junk files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
